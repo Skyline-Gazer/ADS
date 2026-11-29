@@ -1,4 +1,4 @@
-# Working on ADS itself
+# Working on AI Engineering Practices (formerly ADS)
 
 ADS is a lightweight standard, not a new execution framework. Read README.md, STANDARD.md, SAFETY.md, QUALITY.md and [docs/lite-adoption.md](docs/lite-adoption.md) before structural changes. Keep capabilities agent-native: SKILL.md files, concise templates and optional profiles. Do not add a CLI, runner, state machine, duplicate tracker or deployment system unless separately authorized.
 
@@ -12,4 +12,4 @@ Provider-aware adoption: [docs/git-provider.md](docs/git-provider.md). ADS itsel
 
 Keep released v0.4.x history immutable. Single published consumer tag for v0.5.0 (no `v0.5.0-cnb`).
 
-**Direction is frozen at v0.8.1.** Do not open a v0.8.2 or v0.9 cycle, and do not add new framework surface. The active deliverable is the portable [personal agent instructions](personal/AGENTS.md); the rest of the tree is published reference history kept as-is. Do not delete or archive this repository, change consumer pins, or modify global host configuration without separate authorization.
+**Direction is frozen at v0.8.1.** Do not open a v0.8.2 or v0.9 cycle, and do not add new framework surface. The repository's only actively maintained deliverable is the portable [personal agent instructions](personal/AGENTS.md); the rest of the framework tree is published reference material, changed only for factual corrections. The README may describe the active AI engineering practices direction: evaluate agents, harnesses, Skills and methods using real delivery evidence, without mandatory consumer reporting or a new framework roadmap. Keep the repository's existing required Git/CI rules in force for those changes. Do not delete or archive this repository, change consumer pins, or modify global host configuration without separate authorization.
