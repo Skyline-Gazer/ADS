@@ -1,6 +1,19 @@
-# ADS — Agent Development Standard
+# AI Engineering Practices (formerly ADS)
 
-ADS is a **lightweight development convention**, not an orchestration system, approval engine, task database or OS sandbox. Its purpose is to help coding agents finish an authorized goal, verify what actually changed and avoid unnecessary development blockers.
+This repository is a reference for practical AI-assisted software engineering, not an actively developed framework. Its purpose is to improve real product delivery through sound engineering judgment, mature tools and proportionate verification.
+
+## Active direction
+
+- **Agent and harness:** native capabilities, model routing and fallback, delegation, context and tool reliability.
+- **Skills and methods:** evaluate mature external Skills (including Superpowers and Ponytail where appropriate), specifications, planning, testing and review according to the task; no mandatory methodology.
+- **Engineering outcomes:** usability, maintainability, delivery effort, actual product behavior and lessons supported by real evidence. Prefer reuse, composition and simplification over new infrastructure.
+- **Personal instructions:** [personal/AGENTS.md](personal/AGENTS.md) is the sole actively maintained instruction artifact. Record only transferable, useful lessons there; do not turn every incident into a rule.
+
+Projects own their workflows, acceptance and GitHub records. There is no required ADS adoption, consumer report, upgrade cadence or new framework roadmap. Discuss and evaluate methods on their merits, including alternatives to existing practices. Historical material below is retained for existing consumers and reproducibility.
+
+## Frozen ADS framework
+
+ADS (Agent Development Standard) was a lightweight development convention, not an orchestration system, approval engine, task database or OS sandbox.
 
 **Version status:** [v0.8.1 Refine, Don't Reinvent](https://github.com/Skyline-Gazer/ADS/releases/tag/v0.8.1) is the **published, final framework release** (annotated tag `v0.8.1`, commit `d19bacb2725975d69b13a9e77efeb7ddc31ef790`, [release notes](docs/releases/v0.8.1.md), Release PR #148); the ADS framework is frozen at this version. The previous baseline, [v0.8.0 Personal Engineering Glue](https://github.com/Skyline-Gazer/ADS/releases/tag/v0.8.0), remains immutable at `178212c41cce8fbf9354d4066e0f77341f6f23c4`. Pin a published tag or full commit SHA; consumer updates remain separate reviewable changes.
 
@@ -83,4 +96,4 @@ Goal-driven execution; minimum sufficient implementation; project-local `AGENTS.
 
 Released baselines stay immutable; consumer ADS pin updates are separate reviewable PRs. See [docs/how-to-update.md](docs/how-to-update.md) and release notes under [docs/releases/](docs/releases/).
 
-ADS framework development ended at v0.8.1. Maintenance is limited to `personal/AGENTS.md` and factual corrections to this frozen reference material; the repository's existing required Git/CI rules still apply to those changes.
+ADS framework development ended at v0.8.1. Maintenance is limited to `personal/AGENTS.md`, repository orientation and factual corrections to this frozen reference material; the repository's existing required Git/CI rules still apply to those changes.
